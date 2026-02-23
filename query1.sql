@@ -11,4 +11,4 @@ SELECT name, rankscore, year FROM movies WHERE rankscore BETWEEN 5 AND 7 AND yea
 SELECT COUNT(name) FROM movies WHERE rankscore BETWEEN 5 AND 7 AND year BETWEEN 2004 AND 2006;
 
 -- menghitung jumlah movie dengan rating 6
-SELECT name, rankscore FROM movies WHERE rankscore  = 6 LIMIT 10;
+SELECT COUNT(name) FROM movies WHERE rankscore  = 6 LIMIT 10;
