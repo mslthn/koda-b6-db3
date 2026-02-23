@@ -11,5 +11,5 @@
 ![movie-rating-5-7-released-2004-2006](./img/year%20release%20rating.png)
 ![movie-rating-5-7-released-2004-2006-count](./img/year%20release%20rating%20count.png)
 
-## 4. search for movie with ratign 6
+## 4. count movie with ratign 6
 ![movie-rating-6](./img/4.png)
